@@ -1,0 +1,1 @@
+      <a class="nav-link text-white" href="https://rajib3728.github.io/physics-simulator/" target="_blank" rel="noopener noreferrer"><i class="bx bx-atom"></i><span>Physics Simulator</span></a>
