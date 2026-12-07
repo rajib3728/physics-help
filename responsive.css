@@ -1,0 +1,121 @@
+/* Shared responsive styles for all Physics Help topic pages */
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+center,
+.center,
+main,
+article {
+  max-width: 100%;
+}
+
+img,
+video,
+canvas {
+  max-width: 100%;
+  height: auto !important;
+}
+
+iframe {
+  display: block;
+  width: min(100%, 350px);
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 8px auto 16px;
+  border: 0;
+}
+
+p {
+  width: min(90%, 900px) !important;
+  max-width: 100%;
+  margin: 12px auto !important;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+h1,
+h2,
+h3 {
+  max-width: 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+form {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+input,
+button,
+select,
+textarea {
+  max-width: 100%;
+  min-height: 44px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+  width: min(280px, 90%);
+  padding: 8px;
+}
+
+button,
+input[type="submit"] {
+  cursor: pointer;
+  padding: 10px 16px;
+}
+
+/* Existing fixed-width panels used across topic and login pages. */
+#st1 {
+  width: min(600px, calc(100% - 24px)) !important;
+  height: auto !important;
+  min-height: 300px;
+  margin: 12px auto !important;
+  padding: 16px !important;
+  background-size: cover;
+}
+
+@media (max-width: 575.98px) {
+  body {
+    padding: 8px;
+  }
+
+  h1 {
+    font-size: 1.65rem;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+  }
+
+  p {
+    width: 100% !important;
+  }
+
+  a {
+    overflow-wrap: anywhere;
+  }
+
+  #st1 {
+    width: calc(100% - 16px) !important;
+    min-height: 280px;
+  }
+}
