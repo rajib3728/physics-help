@@ -56,12 +56,32 @@ img {
 }
 
 #menu-btn {
+  position: relative;
+  z-index: 1100;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  padding: 0;
   background-color: green;
   color: #fff;
   margin-left: 0;
+  border-radius: 8px;
+  font-size: 1.75rem;
+  line-height: 1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+#menu-btn i {
+  display: block;
+  line-height: 1;
 }
 
 .top-navbar {
+  position: relative;
+  z-index: 1001;
   min-height: 56px;
   padding: 8px 16px !important;
 }
@@ -164,6 +184,17 @@ a[href="register.html"] {
 }
 
 @media (max-width: 575.98px) {
+  .top-navbar {
+    padding: 8px 12px !important;
+  }
+
+  #menu-btn {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+    font-size: 1.75rem;
+  }
+
   center table {
     grid-template-columns: 1fr;
     max-width: 390px;
