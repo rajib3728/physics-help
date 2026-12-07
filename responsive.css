@@ -1,4 +1,8 @@
-/* Shared responsive styles for all Physics Help topic pages */
+/* Shared responsive styles for all Physics Help pages */
+
+:root {
+  color-scheme: light;
+}
 
 html,
 body {
@@ -15,9 +19,9 @@ body {
 }
 
 center,
-.center,
 main,
-article {
+article,
+center table {
   max-width: 100%;
 }
 
@@ -30,11 +34,11 @@ canvas {
 
 iframe {
   display: block;
-  width: min(100%, 350px);
+  width: min(100%, 550px);
   max-width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
-  margin: 8px auto 16px;
+  margin: 10px auto 16px;
   border: 0;
 }
 
@@ -47,6 +51,14 @@ p {
   overflow-wrap: anywhere;
 }
 
+pre {
+  max-width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  text-align: left;
+  padding: 0 12px;
+}
+
 h1,
 h2,
 h3 {
@@ -55,10 +67,16 @@ h3 {
   overflow-wrap: anywhere;
 }
 
-form {
+a {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+form,
+table {
   width: 100%;
-  max-width: 500px;
-  margin: 0 auto;
+  max-width: 900px;
+  margin: 12px auto;
 }
 
 input,
@@ -83,14 +101,18 @@ input[type="submit"] {
   padding: 10px 16px;
 }
 
-/* Existing fixed-width panels used across topic and login pages. */
-#st1 {
+#st1,
+#st2 {
   width: min(600px, calc(100% - 24px)) !important;
   height: auto !important;
   min-height: 300px;
   margin: 12px auto !important;
-  padding: 16px !important;
-  background-size: cover;
+}
+
+#st2 {
+  width: 100% !important;
+  max-width: 100%;
+  min-height: 320px;
 }
 
 @media (max-width: 575.98px) {
@@ -110,12 +132,24 @@ input[type="submit"] {
     width: 100% !important;
   }
 
-  a {
-    overflow-wrap: anywhere;
+  iframe {
+    width: 100%;
   }
 
-  #st1 {
+  table,
+tbody,
+tr,
+td {
+    display: block;
+    width: 100%;
+  }
+
+  td {
+    padding: 4px 0;
+  }
+
+  #st1,
+  #st2 {
     width: calc(100% - 16px) !important;
-    min-height: 280px;
   }
 }

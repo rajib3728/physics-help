@@ -1,0 +1,16 @@
+/* Shared mobile enhancements for Physics Help */
+
+@media (max-width: 575.98px) {
+  .social-links img,
+  img[onclick] {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  .st1,
+  #st1 {
+    display: inline-block;
+    min-height: 44px;
+    line-height: 24px;
+  }
+}
