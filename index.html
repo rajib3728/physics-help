@@ -23,6 +23,7 @@
       <a href="https://www.facebook.com/phosciphi/" aria-label="Facebook"><i class="bx bxl-facebook text-white"></i></a>
     </div>
   </aside>
+  <button type="button" class="sidebar-backdrop" id="sidebar-backdrop" aria-label="Close navigation" tabindex="-1"></button>
 
   <div class="my-container" id="main-content">
     <header class="top-navbar">
@@ -83,17 +84,23 @@
   <script>
     const menuButton = document.querySelector("#menu-btn");
     const sidebar = document.querySelector("#sidebar");
+    const sidebarBackdrop = document.querySelector("#sidebar-backdrop");
+
+    function setSidebar(open) {
+      sidebar.classList.toggle("active-nav", open);
+      sidebarBackdrop.classList.toggle("active", open);
+      menuButton.setAttribute("aria-expanded", String(open));
+      document.body.classList.toggle("menu-open", open);
+    }
 
     menuButton.addEventListener("click", () => {
-      const open = sidebar.classList.toggle("active-nav");
-      menuButton.setAttribute("aria-expanded", String(open));
+      setSidebar(!sidebar.classList.contains("active-nav"));
     });
 
+    sidebarBackdrop.addEventListener("click", () => setSidebar(false));
+
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") {
-        sidebar.classList.remove("active-nav");
-        menuButton.setAttribute("aria-expanded", "false");
-      }
+      if (event.key === "Escape") setSidebar(false);
     });
   </script>
 </body>
